@@ -1,0 +1,14 @@
+# Visual Studio Gecici Dosyalari
+.vs/
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.user
+*.tlog
+*.idb
+*.ipch
+*.sdf
+*.opensdf
